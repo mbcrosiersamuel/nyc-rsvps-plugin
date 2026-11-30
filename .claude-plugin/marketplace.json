@@ -1,0 +1,19 @@
+{
+  "name": "nyc-rsvps",
+  "owner": {
+    "name": "MB Samuel",
+    "email": "hi@nycrsvps.com",
+    "url": "https://www.nycrsvps.com"
+  },
+  "metadata": {
+    "description": "The NYC RSVPs plugin: exact times when reservations open at popular New York City restaurants."
+  },
+  "plugins": [
+    {
+      "name": "nyc-rsvps",
+      "source": "./plugins/nyc-rsvps",
+      "description": "Exact times when reservations open at about 70 hard-to-book New York City restaurants on Resy, OpenTable, Tock, and SevenRooms, with booking links and reminder details.",
+      "category": "lifestyle"
+    }
+  ]
+}
