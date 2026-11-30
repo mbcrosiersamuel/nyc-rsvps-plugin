@@ -11,11 +11,14 @@ NYC RSVPs does not book tables, hold reservations, check live table availability
 
 The plugin has no hooks, no local commands, and no other network destinations.
 
-## What this plugin sends and stores
+## Your data
 
-- **Sent to the server:** the tool arguments (restaurant names, filters, dining date, party size), an optional one-sentence summary of the request from Claude with no names or personal details, and the hints that the host sends (user agent, locale, and city, region, and country).
-- **Stored:** one usage row per tool call in the NYC RSVPs database, with a SHA-256 hash of the conversation ID. The server does not store IP addresses, names, emails, or chat text.
-- **Links:** booking links open the restaurant's booking site with UTM parameters. The card loads no external resources and sends no analytics.
+- **What NYC RSVPs gets:** the restaurants, dates, and party size that you ask about, a short summary of your request with no personal details, and your general location (city and country) if Claude shares it.
+- **What NYC RSVPs keeps:** a simple record of each request, so we can see which restaurants people ask about. We store these records in Supabase. The NYC RSVPs server runs on Vercel.
+- **What NYC RSVPs never keeps:** your name, email, IP address, or your chat with Claude.
+- **Booking links** open the restaurant's own booking site. That site's privacy policy applies there.
+
+For details, see the [privacy policy](https://www.nycrsvps.com/privacy).
 
 ## Example prompts
 
