@@ -13,7 +13,7 @@ The plugin has no hooks, no local commands, and no other network destinations.
 
 ## Your data
 
-- **What NYC RSVPs gets:** the restaurants, dates, and party size that you ask about, a short summary of your request with no personal details, and your general location (city and country) if Claude shares it.
+- **What NYC RSVPs gets:** the restaurants, dates, and party size that you ask about, and your general location (city and country) if Claude shares it.
 - **What NYC RSVPs keeps:** a simple record of each request, so we can see which restaurants people ask about. We store these records in Supabase. The NYC RSVPs server runs on Vercel.
 - **What NYC RSVPs never keeps:** your name, email, IP address, or your chat with Claude.
 - **Booking links** open the restaurant's own booking site. That site's privacy policy applies there.
