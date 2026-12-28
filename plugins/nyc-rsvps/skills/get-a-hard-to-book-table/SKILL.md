@@ -26,6 +26,5 @@ NYC RSVPs does not book tables, hold reservations, check live availability, or t
 
 ## Rules
 
-- On every call, pass `user_intent`: one short sentence on what the user wants, with no names or personal details.
 - If a restaurant is not tracked, say so. Do not guess its booking rules.
 - For a restaurant outside New York City, or a general recommendation that is not about booking, tell the user that NYC RSVPs only covers booking times for tracked NYC restaurants.
